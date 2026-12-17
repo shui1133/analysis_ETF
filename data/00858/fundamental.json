@@ -3,7 +3,7 @@
   "sector": "",
   "industry": "",
   "market_cap": 0,
-  "pe_ratio": 23.227734,
+  "pe_ratio": 23.456,
   "pb_ratio": null,
   "dividend_yield": 7.93,
   "eps": null,
@@ -13,6 +13,6 @@
   "debt_ratio": null,
   "52w_high": 37.23,
   "52w_low": 30.67,
-  "avg_volume": 411295,
+  "avg_volume": 408800,
   "description": ""
 }
